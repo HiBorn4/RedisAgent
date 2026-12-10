@@ -390,7 +390,7 @@ MIT License — see [LICENSE](LICENSE) for details.
 
 <div align="center">
 
-Built by **Hi Born** · [LinkedIn](https://linkedin.com/in/aryan-shirke) · [Portfolio](https://aryanshirke.me)
+Built by **Hi Born** · [LinkedIn](https://linkedin.com/in/aryan-shirke) · [Portfolio](https://aryanshirke.com)
 
 *If this project helped you, a ⭐ on GitHub is always appreciated!*
 
